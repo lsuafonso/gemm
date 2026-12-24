@@ -7,9 +7,9 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CUDA_STANDARD 17)
 set(CMAKE_CUDA_STANDARD_REQUIRED ON)
 
-# GPU architecture (Tesla T4 sm_75 by default)
+# GPU architecture 
 if(NOT DEFINED CMAKE_CUDA_ARCHITECTURES)
-  set(CMAKE_CUDA_ARCHITECTURES 75 CACHE STRING "CUDA target architectures")
+  set(CMAKE_CUDA_ARCHITECTURES native CACHE STRING "CUDA target architectures")
 endif()
 
 find_package(CUDAToolkit REQUIRED)

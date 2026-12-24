@@ -39,3 +39,4 @@ __host__ __device__ constexpr T ceil_div(T a, T b) {
   assert(b != 0 && "ceil_div divisor must be non-zero");
   return a == 0 ? 0 : (a - 1) / b + 1;
 }
+

@@ -1,3 +1,11 @@
+/**
+ * @file main.cu
+ * @author lsuafonso
+ * @brief Main of the program that makes the benchmarking
+ * @version 1.0
+ * @date 2026-12-24
+ */
+
 #include <cstdio>
 #include <cstdlib>
 #include <cublas_v2.h>

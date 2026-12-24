@@ -1,3 +1,11 @@
+/**
+ * @file test_gemm.cu
+ * @author lsuafonso
+ * @brief Suit of tests using GTest
+ * @version 1.0
+ * @date 2026-12-24
+ */
+
 #include <algorithm>
 #include <cmath>
 #include <cublas_v2.h>

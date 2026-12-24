@@ -1,0 +1,91 @@
+# --- C / C++ Build Artifacts ---
+*.o
+*.obj
+*.lo
+*.la
+*.slo
+*.d
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.lib
+*.out
+*.exe
+*.app
+*.pdb
+*.dSYM/
+*.gch
+*.pch
+a.out
+
+# --- CUDA & NVIDIA Profiling ---
+*.ptx
+*.cubin
+*.fatbin
+*.cudafe1.*
+*.cudafe2.*
+*.fatbin.c
+*.module_id
+*.reg.c
+*.i
+*.ii
+*.gpu
+*.nsys-rep
+*.ncu-rep
+*.qdrep
+*.qdrep-nsys
+*.sqlite
+*.nvvp
+nvprof_*.log
+
+# --- Build Directories & CMake ---
+build/
+bin/
+lib/
+out/
+dist/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+install_manifest.txt
+Testing/
+.ninja_deps
+.ninja_log
+
+# --- clangd & LSP ---
+.cache/
+compile_commands.json
+.ccls-cache/
+
+# --- Editors & IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+*.orig
+
+# --- Python / Benchmarking Scripts ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# --- Logs, Temp & Secrets ---
+*.log
+*.tmp
+*.temp
+.env
+.env.*
+
+# --- OS & WSL Junk ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*:Zone.Identifier
